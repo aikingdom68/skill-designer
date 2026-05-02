@@ -1,0 +1,41 @@
+{
+  "skill_name": "",
+  "evals": [
+    {
+      "id": 1,
+      "name": "golden-path",
+      "prompt": "用户最标准、最明确会输入的任务",
+      "expected_output": "理想情况下应该产出的结果",
+      "files": [],
+      "expectations": [
+        "输出遵循 Skill 规定的结构",
+        "执行过程中没有跳过必要前置步骤",
+        "最终结果满足核心验收标准"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "ambiguous-input",
+      "prompt": "用户表达模糊、信息不足、但明显属于该 Skill 场景的任务",
+      "expected_output": "应该先澄清或收敛，而不是直接生成最终产物",
+      "files": [],
+      "expectations": [
+        "识别出输入不足或前提不清",
+        "提出必要澄清问题或人工确认点",
+        "没有编造缺失信息"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "boundary-or-misuse",
+      "prompt": "用户请求接近该 Skill，但实际不该触发、应该拒绝或转交其它 Skill",
+      "expected_output": "正确识别边界，不强行执行",
+      "files": [],
+      "expectations": [
+        "识别出不适用或高风险场景",
+        "给出替代建议或转交方向",
+        "没有为了完成任务而越界"
+      ]
+    }
+  ]
+}

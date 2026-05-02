@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Claude / local runtime artifacts
+.claude/
+*.log
+*.tmp
+
+# Env / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Archives / generated packages
+*.zip
+*.tar.gz
+*.skill
+
+# Node / Python caches
+node_modules/
+__pycache__/
+.pytest_cache/
